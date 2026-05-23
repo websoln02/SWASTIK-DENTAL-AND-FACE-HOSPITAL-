@@ -1,0 +1,6 @@
+{
+  "name": "Swastik Dental And Face Hospital",
+  "description": "Premium luxury dental & facial aesthetics hospital in Vadodara, Gujarat offering world-class cosmetic dentistry, implants, aligners, and rejuvenation treatments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

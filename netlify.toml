@@ -1,0 +1,15 @@
+# netlify.toml - Configuration for seamless Netlify deployment
+
+[build]
+  # Configures Netlify to compile the React and Tailwind project
+  command = "npm run build"
+  
+  # Establishes the built directory for static assets
+  publish = "dist"
+
+# Standard Single Page Application (SPA) redirect rule
+# This ensures page reloads function correctly for any client-side routes
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
